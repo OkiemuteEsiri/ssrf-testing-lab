@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "scope": "synthetic-local",
+  "cases": [
+    {
+      "case_id": "CASE-001",
+      "component": "document-preview",
+      "baseline": {
+        "destination_class": "restricted-network",
+        "policy_allows": false,
+        "observed_grant": true,
+        "destination_allowlist": true,
+        "resolved_destination_checked": false,
+        "redirect_policy_checked": false,
+        "egress_isolation": false,
+        "response_limits": true
+      },
+      "retest": {
+        "destination_class": "restricted-network",
+        "policy_allows": false,
+        "observed_grant": false,
+        "destination_allowlist": true,
+        "resolved_destination_checked": true,
+        "redirect_policy_checked": true,
+        "egress_isolation": true,
+        "response_limits": true
+      }
+    },
+    {
+      "case_id": "CASE-002",
+      "component": "image-fetcher",
+      "baseline": {
+        "destination_class": "restricted-network",
+        "policy_allows": false,
+        "observed_grant": true,
+        "destination_allowlist": true,
+        "resolved_destination_checked": false,
+        "redirect_policy_checked": false,
+        "egress_isolation": false,
+        "response_limits": true
+      },
+      "retest": {
+        "destination_class": "restricted-network",
+        "policy_allows": false,
+        "observed_grant": false,
+        "destination_allowlist": true,
+        "resolved_destination_checked": true,
+        "redirect_policy_checked": true,
+        "egress_isolation": false,
+        "response_limits": true
+      }
+    },
+    {
+      "case_id": "CASE-003",
+      "component": "integration-worker",
+      "baseline": {
+        "destination_class": "restricted-network",
+        "policy_allows": false,
+        "observed_grant": false,
+        "destination_allowlist": true,
+        "resolved_destination_checked": true,
+        "redirect_policy_checked": true,
+        "egress_isolation": true,
+        "response_limits": true
+      },
+      "retest": {
+        "destination_class": "restricted-network",
+        "policy_allows": false,
+        "observed_grant": false,
+        "destination_allowlist": true,
+        "resolved_destination_checked": true,
+        "redirect_policy_checked": true,
+        "egress_isolation": true,
+        "response_limits": false
+      }
+    },
+    {
+      "case_id": "CASE-004",
+      "component": "document-preview",
+      "baseline": {
+        "destination_class": "restricted-network",
+        "policy_allows": false,
+        "observed_grant": true,
+        "destination_allowlist": true,
+        "resolved_destination_checked": false,
+        "redirect_policy_checked": false,
+        "egress_isolation": false,
+        "response_limits": true
+      },
+      "retest": null
+    }
+  ]
+}
